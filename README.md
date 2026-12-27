@@ -1,13 +1,12 @@
-👋 Hi there! I'm Divyani Gulhane
+# Hi there, I'm Divyani Gulhane! 👋
 
-🌟 Welcome to my GitHub profile
+A Computer Science Engineer with a passion for technology, problem-solving, and continuous learning.
 
-About me
+### 🎓 Education
 
-🎓 B.E in Computer Science Engineering | RV Institute of Technology and Management
+- M.Tech in Computer Science Engineering (Machine Intelligence) | PES University
+- B.E. in Computer Science Engineering | RV Institute of Technology and Management
 
-🎓 MTech in Computer Science Engineering | PES University
+### 🤝 Let's Connect
 
-Let's Connect
-📫 Reach me - diugulhane16@gmail.com
-
+📫 [diugulhane16@gmail.com](mailto:diugulhane16@gmail.com)
